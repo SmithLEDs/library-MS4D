@@ -6,8 +6,8 @@
   <TypeName>MasterSCADA.Library.HMI</TypeName>
   <ProjectConfiguration>MasterPLC</ProjectConfiguration>
   <StoreTypeName>FirebirdStore</StoreTypeName>
-  <ProjectChange>2026-10-30T16:14:01.1817965+04:00</ProjectChange>
-  <ProjectVersion>50</ProjectVersion>
+  <ProjectChange>2026-12-08T13:05:45.9800000+04:00</ProjectChange>
+  <ProjectVersion>51</ProjectVersion>
   <ProjectCategory>TOK</ProjectCategory>
   <ProjectCategoriesLocalized>{}</ProjectCategoriesLocalized>
   <DatabaseVersion>WI-V2.5.8.27089 Firebird 2.5</DatabaseVersion>
